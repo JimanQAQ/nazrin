@@ -1,10 +1,10 @@
 # Artwork license
 
-Copyright (c) 2026 [Your name]. All rights reserved except as expressly granted below.
+Copyright (c) 2026 JimanQAQ. All rights reserved except as expressly granted below.
 
 These terms apply to all artwork files in this directory. The artwork is excluded from the repository's MIT License.
 
-Permission is granted to copy and share unchanged copies of the artwork for noncommercial purposes only, provided you credit [Your name], include a link to the source repository at https://github.com/cedard234/nazrin, and retain this notice.
+Permission is granted to copy and share unchanged copies of the artwork for noncommercial purposes only, provided you credit JimanQAQ, include a link to the source repository at https://github.com/cedard234/nazrin, and retain this notice.
 
 No permission is granted to modify the artwork, use it commercially, or use it for AI/ML training or dataset creation. Other uses require the artist's prior written permission.
 
