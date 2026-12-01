@@ -1,0 +1,38 @@
+# === SECRETS: never commit tracker keys ===
+*.keys
+*.key
+*.pem
+keys/
+*_keyfile
+*devices.json
+.env
+
+# KiCad
+*-backups/
+.history/
+*.kicad_prl
+fp-info-cache
+*.lck
+\#auto_saved_files#
+_autosave-*
+*.bak
+*-bak
+
+# Fab outputs (attach to releases instead)
+hardware/production/
+*.gbr
+*.drl
+gerbers/
+
+# Firmware build
+build/
+*.o
+*.elf
+*.map
+
+# Misc
+.DS_Store
+__pycache__/
+
+# datasheets
+docs/datasheets/*

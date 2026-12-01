@@ -1,0 +1,604 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 0.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 0.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(grid_origin 100 100)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(gr_rect
+		(start 100 100)
+		(end 185.6 153.98)
+		(radius 3.18)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "eaa196a2-135d-4f2c-9fe5-33f084ef20eb")
+	)
+	(gr_text "FLOORPLAN DRAFT (User.Drawings) - not fab data"
+		(at 142.800 97.000 0)
+		(layer "Dwgs.User")
+		(uuid "ef190db3-9d78-4ef9-ae4c-4c7308c1dd50")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.225)
+			)
+		)
+	)
+	(gr_rect
+		(start 173.600 100.000)
+		(end 185.600 108.000)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "c2d6bc70-d070-4561-8ff1-90eb2b9d74aa")
+	)
+	(gr_text "ANT KEEPOUT"
+		(at 179.600 103.000 0)
+		(layer "Dwgs.User")
+		(uuid "f111294b-d3c8-4ab1-8c8b-d5df938c9e4b")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.150)
+			)
+		)
+	)
+	(gr_text "12x8 TBD"
+		(at 179.600 105.000 0)
+		(layer "Dwgs.User")
+		(uuid "90c989db-f9a8-47c6-b0d5-7f06e69c2313")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_text "silk logo OK, no Cu"
+		(at 179.600 106.700 0)
+		(layer "Dwgs.User")
+		(uuid "c4ea7bbf-2b8a-4354-8efc-4433b25f438d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.090)
+			)
+		)
+	)
+	(gr_rect
+		(start 166.000 105.000)
+		(end 172.500 108.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "1f5525a3-f90e-4ceb-97db-5d10dd0f59e3")
+	)
+	(gr_text "pi-match"
+		(at 169.250 106.500 0)
+		(layer "Dwgs.User")
+		(uuid "41b38b04-20e6-4a20-9b95-52206361987a")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_rect
+		(start 160.000 109.000)
+		(end 167.000 116.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "aa8e77c3-b36e-44f1-9055-af149d98290c")
+	)
+	(gr_text "SoC"
+		(at 163.500 112.500 0)
+		(layer "Dwgs.User")
+		(uuid "f2b70abc-7208-4231-9ea3-b89118ae1be9")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.180)
+			)
+		)
+	)
+	(gr_rect
+		(start 168.000 110.000)
+		(end 171.500 112.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ad2f8530-5d6e-4fc5-bd51-b17d19bf9b80")
+	)
+	(gr_text "XTAL"
+		(at 169.750 111.250 0)
+		(layer "Dwgs.User")
+		(uuid "7ff0c4e5-43f7-4160-be50-cde486c21bfa")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_rect
+		(start 160.000 117.000)
+		(end 167.000 119.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "3ff9a477-9aab-4fd0-91bd-01860c0cb7f7")
+	)
+	(gr_text "decoupling"
+		(at 163.500 118.250 0)
+		(layer "Dwgs.User")
+		(uuid "bf6af1db-553b-41c5-a9f8-2e1cbd1dbd48")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_rect
+		(start 130.500 124.000)
+		(end 133.500 130.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "142453ec-27e3-4887-bda2-18c67a7798c3")
+	)
+	(gr_text "+"
+		(at 132.000 127.000 0)
+		(layer "Dwgs.User")
+		(uuid "9d20fdec-0a36-4170-8cb0-4ab96d1e5a77")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.180)
+			)
+		)
+	)
+	(gr_text "spring"
+		(at 132.000 131.000 0)
+		(layer "Dwgs.User")
+		(uuid "bff108be-2665-45d9-9f6c-ff8ed75de26e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_rect
+		(start 118.000 133.000)
+		(end 132.000 137.000)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "0c9768fe-7a81-4951-ad58-545f0feffa13")
+	)
+	(gr_text "- tab (B side, under cell)"
+		(at 125.000 135.000 0)
+		(layer "Dwgs.User")
+		(uuid "9f83e17e-c03f-4335-a5b7-0188f0a119c5")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_rect
+		(start 135.000 123.000)
+		(end 142.000 131.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "ce97e6e0-d4bc-4d92-a5cb-fb9646c4606d")
+	)
+	(gr_text "BULK"
+		(at 138.500 127.000 0)
+		(layer "Dwgs.User")
+		(uuid "e32bfe95-9fb8-47ab-83cd-d3edc50ea248")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.150)
+			)
+		)
+	)
+	(gr_text "47-100uF"
+		(at 138.500 128.600 0)
+		(layer "Dwgs.User")
+		(uuid "f6cc78bc-c24c-43d2-b427-ba4761814c91")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_text "VDD route: spring -> bulk -> SoC (short, wide)"
+		(at 150.000 122.000 0)
+		(layer "Dwgs.User")
+		(uuid "8eef5721-c591-4ec8-8d86-3b983dcdd098")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(gr_rect
+		(start 157.000 140.000)
+		(end 171.000 145.000)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "35cc4c1c-731b-4bbe-80d3-e7eb229e0d15")
+	)
+	(gr_text "SWD pads (B side)"
+		(at 164.000 142.500 0)
+		(layer "Dwgs.User")
+		(uuid "3895e1f7-3e26-4125-bb8f-5b8d463b838a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.120)
+			)
+		)
+	)
+	(gr_text "continuous GND both layers + stitching vias"
+		(at 150.000 135.000 0)
+		(layer "Dwgs.User")
+		(uuid "bacff99a-b5a5-4f18-928a-591f3e46b91b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.120)
+			)
+		)
+	)
+	(gr_text "back-side logo / rev / date zone"
+		(at 130.000 147.000 0)
+		(layer "Dwgs.User")
+		(uuid "35e90761-e210-4c3d-8527-d4adb6ca01cc")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.120)
+			)
+		)
+	)
+	(gr_circle
+		(center 104.000 104.000)
+		(end 105.000 104.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "150a2182-0baf-420d-8ec3-ca0976477ace")
+	)
+	(gr_text "H1"
+		(at 104.000 106.200 0)
+		(layer "Dwgs.User")
+		(uuid "b3a84f26-6e1e-4e43-8226-83147d48a3ad")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.120)
+			)
+		)
+	)
+	(gr_circle
+		(center 104.000 150.000)
+		(end 105.000 150.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "6daacba7-a974-4ff2-bb47-a4cee74e4605")
+	)
+	(gr_text "H3"
+		(at 104.000 152.200 0)
+		(layer "Dwgs.User")
+		(uuid "b37cc4f4-f59f-4ab8-978c-b1a302414d49")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.120)
+			)
+		)
+	)
+	(gr_circle
+		(center 181.600 150.000)
+		(end 182.600 150.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "cc11a05f-d4f9-43c0-8aad-e4f471e09214")
+	)
+	(gr_text "H4"
+		(at 181.600 152.200 0)
+		(layer "Dwgs.User")
+		(uuid "888cd235-536e-4ea9-a10d-1c231ca0a207")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.120)
+			)
+		)
+	)
+	(gr_text "no hole near antenna: plastic snap"
+		(at 172.000 149.500 0)
+		(layer "Dwgs.User")
+		(uuid "5039d373-e4d8-479c-9a71-5ab5abeae6c0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.090)
+			)
+		)
+	)
+	(footprint "nazrin:BAT_CR2412_cutout"
+		(layer "F.Cu")
+		(uuid "3b085ab0-ffc5-4633-b4b5-b75be785f4b1")
+		(at 118 127)
+		(property "Reference" "BT1"
+			(at 0 -13.5 0)
+			(layer "F.Fab")
+			(uuid "180044ad-2f9e-4649-b9c3-cbe638a3b867")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CR2412_cutout"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4da2fca4-b3ac-4041-80a9-0086e3820340")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d0bd35b-47c1-49b3-8da4-850d4f639e2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "CR2412 coin cell in PCB cutout (dia 25.0). Cell bottom flush with PCB bottom (0.6 mm board). Pad 1 (+): side spring, top. Pad 2 (-): bottom tab, B.Cu."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3539fd0-92df-46cf-89e2-0cd5510e87f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 12.5 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "Edge.Cuts")
+			(uuid "9f490920-2c8c-40ed-8640-8e6b541e1287")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12.25 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c778155d-f4ad-4d13-bdb7-9e0fce7faeda")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 12.75 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "bf82e615-bfca-4732-85a9-4d979531e17c")
+		)
+		(pad "1" smd rect (at 14 0) (size 2 4) (layers "F.Cu" "F.Mask") (uuid "3a851833-9784-4a9a-8395-3ea29154b291"))
+		(pad "2" smd rect (at 0 14) (size 4 2) (layers "B.Cu" "B.Mask") (uuid "f41fa851-3214-4919-baea-ba4ded1be495"))
+		(model "${KIPRJMOD}/lib/3dmodels/CR2412.wrl"
+			(offset
+				(xyz 0 0 -0.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
